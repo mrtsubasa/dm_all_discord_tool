@@ -1,0 +1,14 @@
+{
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "cheerio": "^1.1.2",
+    "discord.js-selfbot-v13": "^3.7.0",
+    "dotenv": "^17.2.2",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "playwright": "^1.55.1",
+    "process": "^0.11.10",
+    "pupeteer": "^0.0.1",
+    "readline": "^1.3.0"
+  }
+}
